@@ -1,20 +1,11 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+// App.js (Definitivo)
+import React from 'react';
+import { LogBox } from 'react-native';
+import AppNavigator from './src/navigation/AppNavigator';
+
+// Desactivar y ocultar todos los avisos amarillos (Warnings) en la interfaz y consola
+LogBox.ignoreAllLogs();
 
 export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
+  return <AppNavigator />;
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
